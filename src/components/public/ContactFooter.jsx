@@ -27,7 +27,7 @@ export function ContactFooter({ shop }) {
       {/* Prominent Full-Width "Find Us & Quick Pharmacy Help" Bottom Banner */}
       <section
         id="contact"
-        className="no-print scroll-mt-24 border-t border-stone-200 bg-[#EFECE6] py-12"
+        className="no-print scroll-mt-24 border-t border-slate-200 bg-slate-100 py-14"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-5">

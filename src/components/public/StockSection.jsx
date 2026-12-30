@@ -71,7 +71,7 @@ export function StockSection({
   };
 
   return (
-    <section id="stock" className="scroll-mt-24 bg-white py-12 sm:py-16">
+    <section id="stock" className="scroll-mt-24 bg-[#EDF5F2]/60 py-14 sm:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <PrintHeader
           shop={shop}
@@ -127,16 +127,16 @@ export function StockSection({
                   showHospitalColumns,
                 })
               }
-              className="inline-flex items-center gap-2 rounded-xl bg-[#14532D] px-4 py-2.5 text-xs font-bold text-white shadow-sm transition hover:bg-[#166534]"
+              className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2.5 text-xs font-bold text-white shadow-sm transition hover:bg-emerald-700"
             >
-              <Download className="h-4 w-4 text-amber-300" aria-hidden="true" />
+              <Download className="h-4 w-4 text-emerald-100" aria-hidden="true" />
               <span>Export CSV</span>
             </button>
           </div>
         </div>
 
         {/* Search, Filter & Hospital Columns Toggle */}
-        <div className="no-print mt-6 rounded-2xl border border-stone-200 bg-[#EFECE6] p-4 shadow-card">
+        <div className="no-print mt-6 rounded-2xl border-[1.5px] border-slate-300/90 bg-white p-4 shadow-md shadow-slate-300/60">
           <div className="grid gap-3 md:grid-cols-12">
             <div className="flex items-center gap-2.5 rounded-xl border border-stone-300 bg-white px-3.5 py-2.5 shadow-sm focus-within:border-[#15803D] focus-within:ring-2 focus-within:ring-green-700/20 md:col-span-5">
               <Search
@@ -258,11 +258,11 @@ export function StockSection({
         ) : (
           <>
             {/* Desktop Table */}
-            <div className="mt-6 hidden overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-elevated md:block">
+            <div className="mt-6 hidden overflow-hidden rounded-2xl border-[1.5px] border-slate-300/90 bg-white shadow-md shadow-slate-300/60 md:block">
               <div className="table-scroll overflow-x-auto">
                 <table className="w-full border-collapse text-left text-sm">
                   <thead>
-                    <tr className="border-b border-stone-200 bg-[#14532D] text-xs font-semibold uppercase tracking-wider text-green-50">
+                    <tr className="border-b border-slate-200 bg-[#072623] text-xs font-semibold uppercase tracking-wider text-emerald-50">
                       <th className="px-4 py-3.5">Medicine Name</th>
                       {showHospitalColumns && (
                         <th className="px-4 py-3.5">Generic / Salt Composition</th>

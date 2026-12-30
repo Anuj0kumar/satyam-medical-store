@@ -20,14 +20,14 @@ export function BrandsBar({
   return (
     <section
       id="brands"
-      className="no-print scroll-mt-24 border-b border-stone-200 bg-[#EFECE6] py-8"
+      className="no-print scroll-mt-24 border-b border-slate-200 bg-white py-8"
     >
       <div className="mx-auto max-w-7xl space-y-6 px-4 sm:px-6 lg:px-8">
         {/* Dosage Form Pills */}
         <div>
           <div className="mb-3 flex items-center gap-2">
-            <Pill className="h-4 w-4 text-[#15803D]" aria-hidden="true" />
-            <h2 className="text-xs font-bold uppercase tracking-widest text-stone-600">
+            <Pill className="h-4 w-4 text-emerald-600" aria-hidden="true" />
+            <h2 className="text-xs font-bold uppercase tracking-widest text-slate-600">
               Browse by Dosage Form
             </h2>
           </div>
@@ -41,8 +41,8 @@ export function BrandsBar({
                   onClick={() => onSelectForm(form)}
                   className={`rounded-full px-4 py-1.5 text-xs font-semibold transition sm:text-sm ${
                     active
-                      ? 'bg-[#15803D] text-white shadow-card'
-                      : 'border border-stone-200 bg-white text-slate-700 shadow-bento hover:-translate-y-0.5 hover:border-green-300 hover:bg-green-50 hover:text-[#14532D] hover:shadow-card'
+                      ? 'bg-emerald-600 text-white shadow-sm'
+                      : 'border border-slate-200 bg-slate-50 text-slate-700 hover:border-emerald-300 hover:bg-emerald-50 hover:text-emerald-800'
                   }`}
                 >
                   {form}
@@ -56,8 +56,8 @@ export function BrandsBar({
         <div>
           <div className="mb-3 flex items-center justify-between gap-2">
             <div className="flex items-center gap-2">
-              <Building2 className="h-4 w-4 text-[#14532D]" aria-hidden="true" />
-              <h2 className="text-xs font-bold uppercase tracking-widest text-stone-600">
+              <Building2 className="h-4 w-4 text-teal-700" aria-hidden="true" />
+              <h2 className="text-xs font-bold uppercase tracking-widest text-slate-600">
                 Top Allopathy Manufacturers (Click to Filter Stock)
               </h2>
             </div>
@@ -65,7 +65,7 @@ export function BrandsBar({
               <button
                 type="button"
                 onClick={() => onSelectBrand('All')}
-                className="text-xs font-bold text-[#15803D] hover:underline"
+                className="text-xs font-bold text-emerald-700 hover:underline"
               >
                 Clear Brand ({selectedBrand})
               </button>
@@ -79,10 +79,10 @@ export function BrandsBar({
                   key={brand}
                   type="button"
                   onClick={() => handleBrandClick(brand)}
-                  className={`flex items-center justify-center rounded-xl border px-3 py-2.5 text-center text-xs font-bold transition ${
+                  className={`flex items-center justify-center rounded-xl border-[1.5px] px-3 py-2.5 text-center text-xs font-bold transition ${
                     active
-                      ? 'border-[#15803D] bg-[#15803D] text-white shadow-card'
-                      : 'border-stone-200 bg-white text-slate-800 shadow-bento hover:-translate-y-0.5 hover:border-green-400 hover:bg-green-50/70 hover:text-[#14532D] hover:shadow-card'
+                      ? 'border-emerald-600 bg-emerald-600 text-white shadow-sm'
+                      : 'border-slate-200 bg-slate-50/70 text-slate-800 shadow-sm hover:border-emerald-400 hover:bg-emerald-50 hover:text-emerald-800 hover:shadow'
                   }`}
                 >
                   {brand}
